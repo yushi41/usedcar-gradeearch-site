@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "中古車グレード検索",
+  "description": "車体番号からメーカー別グレード情報を取得するChrome拡張",
+  "version": "0.1.0",
+  "action": {
+    "default_title": "グレード検索",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "permissions": ["storage", "sidePanel", "tabs", "scripting", "activeTab"],
+  "host_permissions": [
+    "https://www.toyota.co.jp/*",
+    "https://grade.customer.honda.co.jp/*",
+    "https://grade-search.subaru.jp/*",
+    "https://sgre.suzuki.co.jp/*",
+    "https://www.mitsubishi-motors.co.jp/*",
+    "https://grade-search.nissan.co.jp/*",
+    "https://inquiry.daihatsu.co.jp/*",
+    "https://support.mazda.co.jp/*"
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "bg/service_worker.js"
+  },
+  "sidePanel": {
+    "default_path": "sidepanel/index.html"
+  }
+}

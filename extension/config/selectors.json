@@ -1,0 +1,13 @@
+{
+  "toyota": {
+    "agreeButton": "button[name='agree']",
+    "vinInput": "input[name='vin']",
+    "searchButton": "button[name='search']"
+  },
+  "honda": {
+    "agreeButton": "button[name='agree']",
+    "vinInput": "input[name='vin']",
+    "searchButton": "button[name='search']"
+  }
+  // 以降のメーカーは同様に追記
+}

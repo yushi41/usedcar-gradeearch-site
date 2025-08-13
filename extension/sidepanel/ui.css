@@ -1,0 +1,38 @@
+body {
+  font-family: sans-serif;
+  margin: 10px;
+}
+label {
+  display: block;
+  margin-top: 8px;
+}
+input, select, button {
+  padding: 4px;
+  margin-top: 4px;
+  width: 100%;
+  box-sizing: border-box;
+}
+button {
+  margin-right: 4px;
+}
+#results, #history {
+  margin-top: 10px;
+  border-top: 1px solid #ccc;
+  padding-top: 10px;
+  max-height: 300px;
+  overflow-y: auto;
+}
+.card {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 8px;
+  margin-bottom: 6px;
+  background: #f9f9f9;
+}
+.card h3 {
+  margin-top: 0;
+  margin-bottom: 4px;
+}
+.error {
+  color: red;
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="ui.css">
+<title>グレード検索</title>
+</head>
+<body>
+<div id="app">
+  <h1>グレード検索</h1>
+  <div>
+    <label for="vin">車体番号 (VIN)</label>
+    <input type="text" id="vin" placeholder="例: ABC12345678901234">
+  </div>
+  <div>
+    <label for="make">メーカー</label>
+    <select id="make">
+      <option value="">自動判定</option>
+      <option value="toyota">トヨタ</option>
+      <option value="honda">ホンダ</option>
+      <option value="mazda">マツダ</option>
+      <option value="nissan">日産</option>
+      <option value="subaru">スバル</option>
+      <option value="suzuki">スズキ</option>
+      <option value="mitsubishi">三菱</option>
+      <option value="daihatsu">ダイハツ</option>
+    </select>
+  </div>
+  <div>
+    <button id="searchBtn">検索</button>
+    <button id="historyBtn">履歴</button>
+    <button id="batchBtn">バッチ</button>
+  </div>
+  <div id="progress" style="display:none;">処理中...</div>
+  <div id="results"></div>
+  <div id="history" style="display:none;"></div>
+</div>
+<script src="ui.js"></script>
+</body>
+</html>
